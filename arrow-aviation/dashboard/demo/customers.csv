@@ -1,0 +1,43 @@
+id,name,type,country,region,synthetic
+cust_in01,Operator IN-01 (synthetic),operator,India,,true
+cust_in02,Govt Flight IN-02 (synthetic),govt,India,,true
+cust_in03,Flight School IN-03 (synthetic),ga,India,,true
+cust_in04,MRO IN-04 (synthetic),mro,India,,true
+cust_in05,MRO IN-05 (synthetic),mro,India,,true
+cust_in06,Regional Airline IN-06 (synthetic),airline,India,,true
+cust_in07,Regional Airline IN-07 (synthetic),airline,India,,true
+cust_in08,Govt Flight IN-08 (synthetic),govt,India,,true
+cust_in09,Govt Flight IN-09 (synthetic),govt,India,,true
+cust_in10,Flight School IN-10 (synthetic),ga,India,,true
+cust_in11,MRO IN-11 (synthetic),mro,India,,true
+cust_in12,Defence Unit IN-12 (synthetic),defense,India,,true
+cust_in13,Operator IN-13 (synthetic),operator,India,,true
+cust_in14,MRO IN-14 (synthetic),mro,India,,true
+cust_in15,Regional Airline IN-15 (synthetic),airline,India,,true
+cust_in16,Operator IN-16 (synthetic),operator,India,,true
+cust_ae01,Flight School AE-01 (synthetic),ga,United Arab Emirates,,true
+cust_ae02,Defence Unit AE-02 (synthetic),defense,United Arab Emirates,,true
+cust_ae03,Flight School AE-03 (synthetic),ga,United Arab Emirates,,true
+cust_ae04,Defence Unit AE-04 (synthetic),defense,United Arab Emirates,,true
+cust_ae05,Operator AE-05 (synthetic),operator,United Arab Emirates,,true
+cust_sa01,MRO SA-01 (synthetic),mro,Saudi Arabia,,true
+cust_sa02,MRO SA-02 (synthetic),mro,Saudi Arabia,,true
+cust_om01,Operator OM-01 (synthetic),operator,Oman,,true
+cust_ke01,Flight School KE-01 (synthetic),ga,Kenya,,true
+cust_ke02,MRO KE-02 (synthetic),mro,Kenya,,true
+cust_ke03,Operator KE-03 (synthetic),operator,Kenya,,true
+cust_ke04,Operator KE-04 (synthetic),operator,Kenya,,true
+cust_ke05,MRO KE-05 (synthetic),mro,Kenya,,true
+cust_tz01,Flight School TZ-01 (synthetic),ga,Tanzania,,true
+cust_tz02,Operator TZ-02 (synthetic),operator,Tanzania,,true
+cust_tz03,Flight School TZ-03 (synthetic),ga,Tanzania,,true
+cust_ug01,Operator UG-01 (synthetic),operator,Uganda,,true
+cust_ug02,Operator UG-02 (synthetic),operator,Uganda,,true
+cust_et01,MRO ET-01 (synthetic),mro,Ethiopia,,true
+cust_za01,Operator ZA-01 (synthetic),operator,South Africa,,true
+cust_za02,MRO ZA-02 (synthetic),mro,South Africa,,true
+cust_za03,MRO ZA-03 (synthetic),mro,South Africa,,true
+cust_bw01,Operator BW-01 (synthetic),operator,Botswana,,true
+cust_zm01,Operator ZM-01 (synthetic),operator,Zambia,,true
+cust_ng01,Operator NG-01 (synthetic),operator,Nigeria,,true
+cust_ng02,Operator NG-02 (synthetic),operator,Nigeria,,true

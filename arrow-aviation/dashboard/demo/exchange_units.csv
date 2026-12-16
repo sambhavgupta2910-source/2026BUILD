@@ -1,0 +1,5 @@
+unit_id,propeller_model,serial_number,acquisition_cost,currency,acquired_at,status
+xu_01,King Air 350,SYNX2600,95000,USD,2026-06-15,with_customer
+xu_02,King Air B200 / C90,SYNX8062,80000,USD,2026-06-15,with_customer
+xu_03,Pilatus PC-12,SYNX7750,90000,USD,2026-06-15,with_customer
+xu_04,Beech 1900D,SYNX3517,85000,USD,2026-06-15,with_customer

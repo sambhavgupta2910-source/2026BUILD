@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrow Aviation · Operations Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="viz-root">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">▲</span>
+      <div>
+        <div class="brand-name">Arrow Aviation</div>
+        <div class="brand-sub">Operations dashboard</div>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span id="data-badge" class="badge"></span>
+      <label class="ctl">Period
+        <select id="period">
+          <option value="30">Last 30 days</option>
+          <option value="90">Last 90 days</option>
+          <option value="ytd">Year to date</option>
+          <option value="365" selected>Last 12 months</option>
+          <option value="all">All data</option>
+        </select>
+      </label>
+      <span id="asof" class="asof"></span>
+      <button id="btn-load" class="btn btn-gold" type="button">Load Arrow data</button>
+      <input id="file-input" type="file" accept=".csv,text/csv" multiple hidden>
+    </div>
+  </header>
+  <div id="demo-banner" class="demo-banner" hidden>
+    SYNTHETIC DEMO DATA. Not Arrow's figures and never for quoting. Use <b>Load Arrow data</b> to switch to real exports.
+  </div>
+  <nav id="tabs" class="tabs" role="tablist"></nav>
+  <main id="view" class="view"></main>
+  <footer class="foot">Data stays in this browser. Nothing is uploaded. Pricing and compliance decisions remain with a human.</footer>
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+</div>
+<script src="demo-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+order_id,quote_id,customer_id,placed_at,status,part_number,qty,unit_price,unit_cost,currency,condition,ship_from,shipped_at,delivered_at

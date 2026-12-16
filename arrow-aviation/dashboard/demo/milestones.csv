@@ -1,0 +1,11 @@
+id,item,category,owner,due_date,status,evidence
+A1,Textron authorisation scope confirmed,authorisation,Sambhav,2027-01-31,open,
+A2,Hartzell exchange and export authorisation,authorisation,Sambhav,2027-01-31,in_progress,
+A3,Hartzell exchange programme scope,authorisation,Sambhav,2027-01-31,open,
+A5,UAE armed forces registration filed,month6,Sambhav,2027-07-31,open,
+L1,UAE / India investor structure advice,legal,Sambhav,2027-03-31,open,
+L2,US export controls on re-exports,legal,Sambhav,2027-02-28,in_progress,
+L3,Cape Town Convention applicability,legal,Sambhav,2027-04-30,open,
+C1,Hartzell Middle East facility conflict,verification,Sambhav,2026-12-31,verified,Demo evidence note
+M6-1,"Written scope, title, pay, profit share",month6,Sambhav,2027-01-31,open,
+M6-2,Monthly P&L review with principal,month6,Sambhav,2027-03-05,open,

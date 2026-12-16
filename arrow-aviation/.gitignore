@@ -1,3 +1,4 @@
-# Real pricing stays local until a data policy is agreed
+# Real Arrow exports stay local until a data policy is agreed
 *_actuals.xlsx
 ~$*.xlsx
+dashboard/data/

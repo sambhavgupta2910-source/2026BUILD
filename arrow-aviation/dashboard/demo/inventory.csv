@@ -1,0 +1,87 @@
+part_number,description,location,condition,qty_on_hand,unit_cost,currency,last_movement_at,us_origin
+SYN-61-1000,Propeller blade / hub component,Sharjah,NEW,1,2120.0,USD,2026-09-18,true
+SYN-61-1001,Propeller governor / de-ice boot,Kolkata,NEW,5,3090.0,USD,2026-07-28,true
+SYN-72-1002,PT6A engine component,Kolkata,SV,1,10140.0,USD,2026-11-05,true
+SYN-72-1002,PT6A engine component,Sharjah,NEW,1,10140.0,USD,2026-09-29,true
+SYN-73-1003,Fuel control / nozzle,Kolkata,NEW,1,2530.0,USD,2026-07-25,true
+SYN-73-1003,Fuel control / nozzle,Sharjah,NEW,3,2530.0,USD,2026-09-11,true
+SYN-32-1004,Landing gear / brake assembly,Kolkata,OH,2,5850.0,USD,2026-11-01,true
+SYN-34-1005,Navigation unit,Kolkata,OH,5,16710.0,USD,2026-11-28,true
+SYN-23-1006,Headset / communications,Kolkata,NEW,1,380.0,USD,2026-01-15,true
+SYN-24-1007,Starter-generator / electrical,Kolkata,OH,2,1680.0,USD,2026-06-11,true
+SYN-24-1007,Starter-generator / electrical,Sharjah,OH,5,1680.0,USD,2026-11-17,true
+SYN-30-1008,Ice protection component,Kolkata,NEW,1,990.0,USD,2026-05-12,true
+SYN-21-1009,Air conditioning component,Kolkata,NEW,5,5780.0,USD,2026-05-03,true
+SYN-25-1010,Cabin equipment,Kolkata,OH,5,1200.0,USD,2026-10-28,false
+SYN-72-1013,PT6A engine component,Kolkata,NEW,2,10840.0,USD,2026-11-06,true
+SYN-72-1013,PT6A engine component,Sharjah,SV,1,10840.0,USD,2026-09-04,true
+SYN-73-1014,Fuel control / nozzle,Sharjah,OH,5,4220.0,USD,2026-05-07,true
+SYN-32-1015,Landing gear / brake assembly,Kolkata,SV,1,1980.0,USD,2026-08-12,true
+SYN-34-1016,Navigation unit,Kolkata,OH,1,10310.0,USD,2025-09-03,true
+SYN-23-1017,Headset / communications,Kolkata,NEW,2,260.0,USD,2026-09-26,true
+SYN-24-1018,Starter-generator / electrical,Kolkata,OH,5,5650.0,USD,2025-12-06,true
+SYN-30-1019,Ice protection component,Sharjah,SV,1,2850.0,USD,2026-06-20,true
+SYN-25-1021,Cabin equipment,Sharjah,NEW,5,840.0,USD,2026-04-24,false
+SYN-61-1022,Propeller blade / hub component,Kolkata,SV,2,2820.0,USD,2026-10-28,true
+SYN-61-1023,Propeller governor / de-ice boot,Kolkata,NEW,3,4800.0,USD,2026-07-04,true
+SYN-72-1024,PT6A engine component,Kolkata,OH,5,13780.0,USD,2026-04-21,true
+SYN-73-1025,Fuel control / nozzle,Kolkata,NEW,2,5180.0,USD,2026-09-29,true
+SYN-23-1028,Headset / communications,Kolkata,SV,1,260.0,USD,2026-08-24,true
+SYN-23-1028,Headset / communications,Sharjah,NEW,1,260.0,USD,2026-09-19,true
+SYN-24-1029,Starter-generator / electrical,Kolkata,SV,1,6920.0,USD,2026-12-13,true
+SYN-24-1029,Starter-generator / electrical,Sharjah,OH,1,6920.0,USD,2026-05-04,true
+SYN-30-1030,Ice protection component,Kolkata,OH,2,800.0,USD,2026-03-19,true
+SYN-30-1030,Ice protection component,Sharjah,OH,1,800.0,USD,2026-11-02,true
+SYN-25-1032,Cabin equipment,Kolkata,NEW,1,560.0,USD,2026-11-10,false
+SYN-61-1033,Propeller blade / hub component,Kolkata,SV,1,7590.0,USD,2026-11-12,true
+SYN-61-1034,Propeller governor / de-ice boot,Kolkata,NEW,3,5070.0,USD,2026-01-19,true
+SYN-72-1035,PT6A engine component,Kolkata,OH,3,13250.0,USD,2026-09-02,true
+SYN-73-1036,Fuel control / nozzle,Kolkata,SV,2,5000.0,USD,2026-12-09,true
+SYN-32-1037,Landing gear / brake assembly,Kolkata,NEW,1,3610.0,USD,2025-11-21,true
+SYN-32-1037,Landing gear / brake assembly,Sharjah,SV,5,3610.0,USD,2026-09-13,true
+SYN-34-1038,Navigation unit,Kolkata,NEW,1,5700.0,USD,2026-01-22,true
+SYN-34-1038,Navigation unit,Sharjah,NEW,3,5700.0,USD,2026-08-31,true
+SYN-23-1039,Headset / communications,Kolkata,NEW,3,1100.0,USD,2025-11-01,true
+SYN-24-1040,Starter-generator / electrical,Kolkata,NEW,5,10760.0,USD,2026-10-09,true
+SYN-30-1041,Ice protection component,Kolkata,NEW,5,2220.0,USD,2026-08-14,true
+SYN-21-1042,Air conditioning component,Kolkata,OH,5,5820.0,USD,2026-05-05,true
+SYN-25-1043,Cabin equipment,Kolkata,OH,3,1240.0,USD,2026-09-25,false
+SYN-25-1043,Cabin equipment,Sharjah,SV,3,1240.0,USD,2026-04-29,false
+SYN-61-1044,Propeller blade / hub component,Kolkata,NEW,1,2650.0,USD,2026-03-20,true
+SYN-61-1045,Propeller governor / de-ice boot,Kolkata,SV,1,5110.0,USD,2026-05-27,true
+SYN-61-1045,Propeller governor / de-ice boot,Sharjah,SV,3,5110.0,USD,2026-10-16,true
+SYN-72-1046,PT6A engine component,Kolkata,OH,5,19280.0,USD,2026-10-10,true
+SYN-32-1048,Landing gear / brake assembly,Kolkata,NEW,1,1750.0,USD,2026-11-23,true
+SYN-34-1049,Navigation unit,Kolkata,NEW,2,12360.0,USD,2026-10-27,true
+SYN-23-1050,Headset / communications,Sharjah,NEW,3,500.0,USD,2026-12-05,true
+SYN-24-1051,Starter-generator / electrical,Kolkata,SV,1,9490.0,USD,2026-04-07,true
+SYN-30-1052,Ice protection component,Kolkata,NEW,1,2030.0,USD,2026-08-04,true
+SYN-30-1052,Ice protection component,Sharjah,NEW,1,2030.0,USD,2025-10-14,true
+SYN-21-1053,Air conditioning component,Kolkata,OH,3,5980.0,USD,2026-11-14,true
+SYN-25-1054,Cabin equipment,Kolkata,OH,5,1120.0,USD,2026-08-21,false
+SYN-61-1055,Propeller blade / hub component,Kolkata,NEW,3,2460.0,USD,2026-09-10,true
+SYN-61-1056,Propeller governor / de-ice boot,Kolkata,NEW,1,3340.0,USD,2026-11-03,true
+SYN-72-1057,PT6A engine component,Kolkata,NEW,5,5880.0,USD,2026-11-17,true
+SYN-72-1057,PT6A engine component,Sharjah,OH,2,5880.0,USD,2026-10-16,true
+SYN-73-1058,Fuel control / nozzle,Kolkata,OH,1,2560.0,USD,2026-08-23,true
+SYN-32-1059,Landing gear / brake assembly,Kolkata,NEW,3,4250.0,USD,2026-11-27,true
+SYN-34-1060,Navigation unit,Kolkata,SV,1,12820.0,USD,2026-06-28,true
+SYN-23-1061,Headset / communications,Kolkata,NEW,2,760.0,USD,2026-08-25,true
+SYN-23-1061,Headset / communications,Sharjah,OH,1,760.0,USD,2026-10-21,true
+SYN-30-1063,Ice protection component,Kolkata,NEW,1,3700.0,USD,2026-11-04,true
+SYN-30-1063,Ice protection component,Sharjah,NEW,5,3700.0,USD,2026-08-18,true
+SYN-21-1064,Air conditioning component,Kolkata,NEW,2,1590.0,USD,2026-10-28,true
+SYN-25-1065,Cabin equipment,Kolkata,NEW,3,1390.0,USD,2026-11-05,false
+SYN-61-1066,Propeller blade / hub component,Kolkata,NEW,1,4330.0,USD,2026-10-07,true
+SYN-61-1066,Propeller blade / hub component,Sharjah,SV,3,4330.0,USD,2026-10-30,true
+SYN-61-1067,Propeller governor / de-ice boot,Kolkata,SV,1,4430.0,USD,2026-10-19,true
+SYN-61-1067,Propeller governor / de-ice boot,Sharjah,OH,1,4430.0,USD,2026-10-11,true
+SYN-72-1068,PT6A engine component,Kolkata,SV,2,13080.0,USD,2026-04-27,true
+SYN-73-1069,Fuel control / nozzle,Sharjah,SV,1,5710.0,USD,2026-01-29,true
+SYN-32-1070,Landing gear / brake assembly,Kolkata,NEW,3,2240.0,USD,2026-10-31,true
+SYN-24-1073,Starter-generator / electrical,Kolkata,SV,2,9180.0,USD,2026-09-11,true
+SYN-24-1073,Starter-generator / electrical,Sharjah,NEW,5,9180.0,USD,2026-12-04,true
+SYN-30-1074,Ice protection component,Kolkata,NEW,1,2880.0,USD,2026-09-07,true
+SYN-21-1075,Air conditioning component,Kolkata,SV,5,4470.0,USD,2025-08-19,true
+SYN-25-1076,Cabin equipment,Kolkata,NEW,1,2220.0,USD,2026-09-25,false
+SYN-61-1078,Propeller governor / de-ice boot,Kolkata,NEW,5,13280.0,USD,2026-08-18,true
