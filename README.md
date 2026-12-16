@@ -2,10 +2,11 @@
 
 PRISM 2026 build handoff repository.
 
-This repo contains two separated workstreams:
+This repo contains separate workstreams:
 
 - `prism-valuation-web-mvp/` - current advisor-facing web MVP prototype.
 - `prism-original-colab-analysis/` - original Colab/Jupyter analytical baseline, preserved separately because it was considered more accurate.
+- `arrow-aviation/` - Arrow Aviation turboprop parts, Hartzell exchange and overhaul workstream. Context and build backlog only; independent of PRISM.
 
 ## Important Status
 
